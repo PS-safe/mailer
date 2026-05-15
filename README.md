@@ -127,7 +127,7 @@ go test ./...
 MAIL_FROM=a@b.com go run ./cmd/sendmail -to c@d.com -text hi
 ```
 
-## Roadmap
+## Future work
 
 - [ ] Cc / Bcc / Reply-To
 - [ ] Attachments
